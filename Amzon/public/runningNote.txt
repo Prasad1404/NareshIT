@@ -1,0 +1,36 @@
+
+27_DEC_2024(WEBSERVICE CREATED , ROUTES FOLDER , APP.JS , NPM START, NODEMON INSTALL, NODEMON START)
+====================================================================================================
+AMZOn is my project . You can go there can get my today onwards docunent and project.
+
+
+public folder -> Is a static folder which server should not touch
+                 at the time start
+
+              -> this can be accessues other user.
+              -> Except this folder user can not access .
+ Webeserver :
+      1. Host the resources
+      2. Creating webservice - thorugh which client/user can communicate with the server
+
+
+webservices run the jobs independently 
+
+
+Creates external javascript file 
+after changes everytime we need to start the server.
+terminate  the server : CTRL + C 
+start the server : npm start
+
+nodemon :- automatically start the server 
+install the  package : npm install nodemon 
+start nodemon : nodemon start
+
+
+1. Header part- imitating Amazon including logo -> Gopi Assigned 
+2. Footer Changes - look and feel  - venkatesh -> assigned 
+3. Carosel  Home page - bootstrap - Prasad - Assigned 
+4. Card homepage - Harsh 
+
+
+
