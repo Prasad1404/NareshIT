@@ -1,0 +1,80 @@
+Dec 27:
+    Webserver:
+        1. Host the resources
+        2. Creating webservices - through which client/user can communicate with Server
+
+-----------
+
+Dec 28:
+
+Jan 02:
+-------
+DB -> Store the data in organized format(tab1)
+  
+    DB->Store the data in organized format(tables/collecections)
+        oracle, Sql, Sql server, Mongodb etc..
+
+    Mongo DB:
+        1. Stores the data in the form of BSON(json) 
+
+
+RDBMS - SQL database
+---------------------
+First step - create schema 
+        create table tbl_student_details(sno, name, Age, gender, passportNo, Panno)
+        Student details -tbl_student_details
+        sno     name    Age     Gender      Passport No     PAN No
+        1       Raj     20      Male        Ab2345          abc     
+        2.      Krish   10      Male        Raffg4          null
+        3.      Teena   10      Female      null            null
+
+        Here if we not entering any data then it takes null to becase a same structre.
+
+        In a  table every row should have same structre / schema   
+
+        select * from abc
+        select sname, age, gender from studentDetails
+
+
+Mongodb    - No SQL DB 
+----------------------- 
+    1. We don't need interact with collects through query, but through commands
+    2. Data gets stored in collection  not in table
+       collection is collection of documents.
+       documents is nothing but it's a json.
+
+    adv of jsom:
+
+    var studentDetails = {
+        details: [
+            {name: 'raj', age: 20, gender: 'male', address: {dno: 123, loc: 'hyd'}},
+            {name: 'raj', age: 20, gender: 'male', passport: 123},
+            {name: 'raj', age: 20, gender: 'male', panno: 123},
+            {name: 'Krish', age: 20, gender: 'male'}
+        ]
+    }   
+    In DB separate Address table we have to create if it's not there where as In Mongo db same collection itself we can define
+
+ Table -> tbl_student_details
+        select sname, sage from tbl_student_details -> SQL query   
+
+Collecion -> studentDetails 
+
+    collection.find({sname,sage})
+
+ SQL db:-
+    primary key to add the unique ness
+    create table studentDetails(sid varchar primaryKey)   
+
+ No-SQL -Mongo
+    Every document within a collection, should have a key '_ID', with unique value
+    If the user missed to create _ID field, it automatically add the field with unique value to it.   
+
+
+ 3rd Jan 2025
+ =============  
+
+
+ sql :- 
+     selcct * from tbl_bookdetails -> db.collname.find();
+     seelct * from table_bookdetails where catergory = "sample" -> db.collecection.find({categroy: 'sample})   

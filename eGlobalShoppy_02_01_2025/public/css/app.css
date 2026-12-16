@@ -1,0 +1,30 @@
+body {
+    background-color: #ccc !important;
+}
+header, footer, main {
+    background-color: #fff;
+    margin-bottom: 5px;
+}
+main {
+    min-height: 500px;
+}
+
+header {
+    height: 80px;
+    background-color: #000;
+    color: #fff;
+    text-align: center;
+}
+
+
+.invalidCredentials {
+    display: none;
+    font-weight: bold;
+    color: red;
+}
+row1  {
+
+    float: left;
+
+}
+
