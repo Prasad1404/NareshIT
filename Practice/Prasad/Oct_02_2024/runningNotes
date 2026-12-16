@@ -1,0 +1,19 @@
+CSS property:
+   Float:
+      float: left/right 
+        1. we can change the default rendenring direction of any dom element to either left or right
+        2. while we change the default rendering direction of multiple continues elements using float property, 
+           they all will try to render within the same line, irrelevant of whether its a block or inline elements
+       
+       clear: left/right/both
+
+
+ If at all we would like  to maintain a gap/space within or between the dom elements      
+      
+      1. margin : space between dom elements
+           maargin: 10px;
+           margin : 10px 20px
+           margin: 10px 20px 30px 40px
+      
+      2. padding : The space been occupied between the border and the content of the container
+      

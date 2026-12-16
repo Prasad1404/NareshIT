@@ -1,0 +1,8 @@
+Dec 27:
+    Webserver:
+        1. Host the resources
+        2. Creating webservices - through which client/user can communicate with Server
+
+-----------
+
+Dec 28:

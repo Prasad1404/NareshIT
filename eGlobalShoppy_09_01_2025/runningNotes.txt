@@ -1,0 +1,32 @@
+Dec 27:
+    Webserver:
+        1. Host the resources
+        2. Creating webservices - through which client/user can communicate with Server
+
+-----------
+
+Dec 28:
+
+
+Jan - 06
+    Postman - A tool to test apis's
+
+Jan 07
+
+    Banking proj 
+
+        15 apiss/ webservices 
+
+            4 diff env 
+                Dev 
+                    http://devserv.abc.com/get/insurencedetails
+                Sit 
+                    http:/sitserv.abc.com/get/insurencedetails
+                Uat 
+                    http://uatserv.abc.com/get/insurencedetails
+                Prod 
+                    http:/abc.com/get/insurencedetails
+                BCP
+                    http://bcpserv.abc.com/get/insurencedetails
+
+location 

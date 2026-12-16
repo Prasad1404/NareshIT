@@ -1,0 +1,18 @@
+HTML
+----
+    Inline and Block level elements
+        2 types 
+        Block  Level Element:
+            1. Best example  is div tag
+            2. Every block level elements will try to render on page, by coming new line 
+            3. The elements which is following the block level element, will comes to new  line
+            4. Block level elements always trys to render 100% width of the container
+            5. We can always control the dimentions of  a block level element through width and height css property 
+        Inline Element:
+            1. Best example is span tag
+            2. They always tries to render within the same line
+            3. The width of an inline elements depends on the content what  it is holding 
+            4. We cannot control the dimentions of any inline elements
+
+
+    

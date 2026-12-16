@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Demonstrating CSS overflow property</title>
+    <style>
+        .container{
+            border: 2px solid lightcoral;
+            height: 500px;
+            width: 400px;
+            overflow: auto;
+
+        }
+        .block{
+            width: 100px;
+            height: 110px;
+            text-align: center;
+            font-weight: bold;
+            border: 1px solid black;
+        }
+        .block1{
+            background-color: yellow;
+        }
+        .block2{
+            background-color: green;
+        }
+        .block3{
+            background-color: red;
+        }
+        .block4{
+            background-color: tomato;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+         <div class="block block1">Block1</div>
+         <div class="block block2">Block1</div>
+         <div class="block block3">Block1</div>
+         <div class="block block4">Block1</div>
+         <div class="block block1">Block1</div>
+         <div class="block block2">Block1</div>
+         <div class="block block3">Block1</div>
+         <div class="block block4">Block1</div>
+
+
+    </div>
+    
+</body>
+</html>

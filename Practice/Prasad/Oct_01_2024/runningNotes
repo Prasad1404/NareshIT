@@ -1,0 +1,37 @@
+Difference Between   Relative and absolute paths and Global paths
+    Global paths :- It's public path, anyone can access It
+                    example:-https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7QOhmJue0kemG0hNwOx
+    
+    Abolsute paths: Complete disk path of image is called aboslute path.
+                    it can  be access in local. Outside It won't be visible
+                    example:-file:///Users/kalpana/Desktop/images/employeeMale1.png"
+
+    Relative path: path which can be located through html file
+                    it can be visible to all if complete folder is downloaded
+                    example : images/pic1.png
+                              ../images/employeeMale2.png
+                              ../../images/employeeMale2.png
+
+                    this relative path always recommonded
+
+    PseodoClassess:
+               hover
+               focus
+               first-child
+               last-child
+               checked
+               disabled
+
+
+               Syntax:-
+                     Selector:<pseodoClassname>{
+                        .....
+                     }
+
+               Example:- 
+                      h3:hover{
+                        color:red;
+                      }
+
+    PseodoElements:
+            we can apply  the css to not to the complete content of element, but we could apply the css partially                
